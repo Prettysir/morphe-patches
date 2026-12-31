@@ -15,7 +15,7 @@ object SamsungGalleryConstants {
         apkFileType = ApkFileType.APK,
         appIconColor = 0xF0466E,
         targets = listOf(
-            AppTarget(version = "15.9.01.7"),
+            AppTarget(version = "15.9.03.0"),
         ),
     )
 }
