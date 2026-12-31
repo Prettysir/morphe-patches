@@ -15,6 +15,7 @@ object NothingGalleryConstants {
         targets = listOf(
             AppTarget(version = "3.1.4.1030", minSdk = 34, description = "needs Android 14 or newer"),
             AppTarget(version = "3.1.3.1019", minSdk = 34, description = "needs Android 14 or newer"),
+            AppTarget(version = "3.1.7.1207", minSdk = 34, description = "needs Android 14 or newer"),
         ),
     )
 }
